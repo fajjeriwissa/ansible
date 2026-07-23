@@ -36,7 +36,7 @@ options:
         absent: The O(path) should not exist, As needed, files, hard links and symlinks will be unlinked, directories will be recursively deleted.
                 In the case of a directory, if C(diff) is declared, you will see the files and folders deleted listed under C(path_contents).
                 The actoin will not fail if the O(path) does not exist as the state did not change.
-        directory: The target is a directiory. If needed, all intermediate subdirectories will be created,
+        directory: The target is a directory. If needed, all intermediate subdirectories will be created,
                    using the supplied permissions.
         file: The O(path) is a file, if no other options were specified, it can be used to query the current information of the O(path). 
         hard: The O(path) is a hard link to the specified O(src).
